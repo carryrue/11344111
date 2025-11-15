@@ -1,0 +1,231 @@
+*{
+    font-family:微軟正黑體;
+    background-color: black;
+    color: white;
+}
+main{
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+        "header header"
+        "section section";
+
+}
+.text{
+    background-color: rgb(57, 57, 57);
+    transition: background-color 0.3s; 
+}
+.text p{
+    background-color: rgb(57, 57, 57);
+    transition: background-color 0.3s; 
+}
+.imgg{
+    width: 200px;
+    height: auto;
+    margin-top: 10px;
+    border-radius: 10px;
+    background-color: rgb(57, 57, 57);
+    display: block;
+}
+.experience-block:hover .image{
+    background-color: #727d8f;
+}
+.experience-block:hover .text{
+    background-color: #727d8f;
+}
+.experience-block:hover .text p{
+    background-color: #727d8f;
+}
+.image {
+    background-color: rgb(57, 57, 57); 
+    padding: 10px;              
+    border-radius: 10px;        
+    display: inline-block;
+    transition: background-color 0.3s;       
+}
+header{
+    grid-area: header;
+    color: white;
+    background-color: rgb(15, 15, 172);
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+}
+.link{
+    font-size: 20px;
+    text-decoration: none;
+    color: rgb(219, 216, 216);
+    background-color: rgb(15, 15, 172);
+    text-align: right;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 4px;
+
+}
+.link:hover{
+    background-color: rgb(18, 18, 142);
+    color: white;
+}
+.title{
+    font-size: 30px;
+    text-align: left;
+    color: yellow;
+    background-color: rgb(15, 15, 172);
+    padding: 10px;
+    border-radius: 5px;
+
+}
+nav{
+    margin: 0;
+    margin-left: 150px;
+    font-family: 新細明體;
+}
+section{
+    grid-area: section;
+    text-decoration: none;
+    padding: 20px;
+    margin-top: 10px;
+    color: white;
+}
+.photo{
+    width: 250px;
+    height: auto;
+    border-radius: 50%;
+    margin-left: 150px;
+    object-fit: cover; 
+}
+.card{
+    margin-top: 30px;
+    display: flex;
+}
+.xp{
+    margin-left: 150px;
+    margin-top: 50px;
+    line-height: 1.6;
+    font-size: 30px;
+}
+.experiences{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    margin-left: 150px;
+}
+.experience-block .exp-title{
+    font-size: 18px;
+    margin: 0;
+    color: white;
+    background-color: rgb(57, 57, 57);
+    transition: background-color 0.3s; 
+}
+.experience-block{
+    flex: 1;             
+    padding: 20px;
+    background-color: rgb(57, 57, 57);
+    border-radius: 10px;
+    text-align: center;
+    transition: background-color 0.3s;
+    cursor: pointer;
+    height: 80px;
+}
+.experience-block:hover {
+    background-color: #727d8f;
+}
+.experience-block:hover .exp-title {
+    background-color: #727d8f;
+}
+.experience-block:hover .content{
+    background-color: #727d8f;
+}
+.experience-block:hover ul{
+    background-color: #727d8f;
+}
+.experience-block:hover::after{
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+}
+.experience-block .content {
+    display: none;
+    margin-top: 10px;
+    text-align: center;
+    margin-left: 15px;
+    background-color: rgb(57, 57, 57);
+    transition: background-color 0.3s; 
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+.experience-block ul{
+    transition: background-color 0.3s;
+}
+ul{
+    list-style: none;
+    text-align: left;
+    background-color: rgb(57, 57, 57);
+}
+li{
+    font-size: 20px;
+    background-color: rgb(57, 57, 57);
+}
+.py{
+    animation: bar1 2s ease-out;
+    border-left-width: 1200px;
+    border-left-style: solid;
+    border-left-color: #4B8BBE; 
+}
+@keyframes bar1{
+    from{
+        border-left-width: 0px;
+    }
+    to{
+        border-left-width: 1200px;
+    }
+}
+.java{
+    animation: bar2 2s ease-out;
+    border-left-width: 800px;
+    border-left-style: solid;
+    border-left-color: #4B8BBE; 
+}
+@keyframes bar2{
+    from{
+        border-left-width: 0px;
+    }
+    to{
+        border-left-width: 800px;
+    }
+}
+.html{
+    animation: bar3 2s ease-out;
+    border-left-width: 900px;
+    border-left-style: solid;
+    border-left-color: #4B8BBE; 
+}
+@keyframes bar3{
+    from{
+        border-left-width: 0px;
+    }
+    to{
+        border-left-width: 900px;
+    }
+}
+.info{
+    margin-left: 800px;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+.info h2 {
+    font-size: 40px;
+    margin: 0;
+}
+.info p {
+    font-size: 18px;
+    color: white;
+    margin: 0;
+}
+
+
+
+

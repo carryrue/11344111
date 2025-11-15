@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+<script>/*點擊特效*/
+function toggleContent(block) {
+    const title = block.querySelector('.exp-title');
+    const content = block.querySelector('.content');
+    title.style.display = 'none';
+    content.style.display = 'flex';
+    block.onclick = null;
+}
+</script>
+</head>
+<body>
+    <header>
+        <nav class="title">我的網站</nav>
+        <div class="link">
+        <a href="https://www.instagram.com/rue8179/" class="link">聯絡資訊</a>
+        <a href="mailto:benson101016@gmail.com" class="link">聯絡我們</a>
+        </div>
+    </header>
+    <section>
+        <div class="card">
+            <img src="img/477574.jpg" class="photo">
+            <div class="info">
+                <h2>楊博丞</h2>
+                <p>Chung Yuan Christian University</p>
+                <p>&nbsp;</p>
+                <P>「在哪裡跌倒，就在哪裡躺好」</P>
+            </div>
+        </div>
+    <section>
+    <section>
+        <p class="xp">經歷</p>
+        <div class="experiences">
+            <div class="experience-block" onclick="toggleContent(this)">
+                <div class="exp-title">點擊查看內容</div>
+                <div class="content">
+                    <div class="text">
+                        <p>多益綠色證書</p>
+                        <p>在2025年9月取得多益綠色證書（TOEIC），具備基本英語聽說讀寫能力，能夠應對日常工作溝通需求，並持續提升語言能力以應用於職場及國際交流。</p>
+                    </div>
+                    <div class="image">
+                        <img src="img/1744882915732.png" class="imgg">
+                    </div>
+                </div>
+            </div>
+            <div class="experience-block" onclick="toggleContent(this)">
+                <div class="exp-title">點擊查看內容</div>
+                <div class="content">
+                    <div class="text">
+                        <p>台北市高中職學生大數據與AI應用競賽</p>
+                        <p>曾參加台北市高中職學生大數據與AI應用競賽，憑藉資料分析與人工智慧應用能力，團隊榮獲第一名。透過比賽提升問題解決、資料處理與專案合作能力，並培養對AI技術的實務應用經驗。</p>
+                    </div>
+                    <div class="image">
+                        <img src="img/pic.png" class="imgg">
+                    </div>
+                    
+
+                </div>
+            </div>
+            <div class="experience-block" onclick="toggleContent(this)">
+                <div class="exp-title">點擊查看內容</div>
+                <div class="content">
+                    <div class="text">
+                        <p>多媒體其中項目 製作個人履歷網頁</p>
+                        <p>大二時在多媒體課程中完成專題，製作個人履歷網頁，將文字、圖片與互動設計整合呈現，不僅展現自我介紹與作品，也練習了前端網頁設計、版面排版與使用者體驗，提升了網站設計與多媒體應用能力。</p>
+                    </div>
+                    <div class="image">
+                        <img src="img/web.png" class="imgg">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <p class="xp">能力</p>
+        <div class="experiences">
+            <div class="experience-block" onclick="toggleContent(this)">
+                <div class="exp-title">點擊查看內容</div>
+                <div class="content">
+                    <ul class="skills-list">
+                        <li class="py">&nbsp;&nbsp;Python</li><br>
+                        <li class="java">&nbsp;&nbsp;Java</li><br>
+                        <li class="html">&nbsp;&nbsp;HTML</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <p class="xp">關於我</p>
+        <div class="experiences">
+            <div class="experience-block" onclick="toggleContent(this)">
+                <div class="exp-title">點擊查看內容</div>
+                <div class="content">
+                    <div class="text">
+                        <p>我目前就讀資訊管理學系，希望將數據分析與程式技能結合應用於實務。在大學期間，我積極參與校內研究專案與實習，將課堂所學知識落實於專案開發、資料分析及系統管理中，累積實務經驗。此外，我也持續自學各類程式語言與數據分析工具，提升問題解決與專案管理能力。我曾參加校內與市級競賽，運用AI與大數據技術完成專案，獲得優異成績，這讓我更有信心將所學技術應用於實際工作中。我希望未來能在貴公司發揮所長，不僅完成工作任務，也能持續學習新技術，為團隊創造更高價值，並為個人職涯發展奠定扎實基礎。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
